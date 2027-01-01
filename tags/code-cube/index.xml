@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Code Cube on Rex Blog</title>
+    <link>https://rextechie.github.io/tags/code-cube/</link>
+    <description>Recent content in Code Cube on Rex Blog</description>
+    <image>
+      <title>Rex Blog</title>
+      <url>https://rextechie.github.io/images/ui/profile-480.jpg</url>
+      <link>https://rextechie.github.io/images/ui/profile-480.jpg</link>
+    </image>
+    <generator>Hugo -- 0.125.7</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 31 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <atom:link href="https://rextechie.github.io/tags/code-cube/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 年，我是如何使用 AI 的</title>
+      <link>https://rextechie.github.io/posts/ai/ai_review_2026/</link>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 +0800</pubDate>
+      <guid>https://rextechie.github.io/posts/ai/ai_review_2026/</guid>
+      <description>从 Code Cube 里两次看似重复的查询，聊聊我这一年怎么用 ChatGPT 和 Codex。</description>
+    </item>
+  </channel>
+</rss>
