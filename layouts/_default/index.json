@@ -1,4 +1,4 @@
-{{- $.Scratch.Add "index" slice -}}
+{{- $.Scratch.Set "index" slice -}}
 {{- range where site.RegularPages "Section" "posts" -}}
     {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) -}}
         {{- $tags := .Params.tags | default (slice) -}}

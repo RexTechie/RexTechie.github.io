@@ -1,0 +1,63 @@
+.post-content .ai-replay {
+    display: block;
+    position: relative;
+    container-type: inline-size;
+    margin-bottom: 1.5em;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: none;
+    background: #078bf8;
+}
+
+.post-content .ai-replay img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 0;
+}
+
+.post-content .ai-replay .ai-replay__title {
+    position: absolute;
+    top: 15%;
+    left: 8%;
+    width: 33%;
+}
+
+.ai-replay__button {
+    position: absolute;
+    left: 8.5%;
+    top: 65%;
+    display: inline-flex;
+    align-items: center;
+    gap: .55em;
+    padding: .55em 1em;
+    color: #101c42;
+    background: #ffdc42;
+    font-size: clamp(12px, 2.45cqi, 20px);
+    font-weight: 750;
+    line-height: 1.35;
+    border: .16em solid;
+    box-shadow: 0 .2em #101c42, inset 0 .12em #fff8, inset 0 -.17em #f3a635;
+}
+
+.ai-replay__button svg {
+    width: .9em;
+    height: .9em;
+}
+
+.ai-replay:is(:hover, :focus-visible) .ai-replay__button {
+    transform: translateY(-2px);
+    background: #ffe985;
+}
+
+@media (max-width: 480px) {
+    .article-column:has(.ai-replay) .post-title {
+        font-size: clamp(22px, 6.95vw, 32px);
+        text-wrap: balance;
+    }
+
+    .post-content:has(.ai-replay) pre code {
+        font-size: clamp(11.5px, 3.25vw, 13px);
+    }
+}

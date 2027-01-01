@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0989fe">
+<meta name="description" content="《2026 年，我是如何使用 AI 的》互动回放。六段对话，几组数据，和我用来写代码、读论文、做闭卷测试的提示词。">
+<title>我的 AI 进化史 · 2026 年，我是如何使用 AI 的 | Rex Blog</title>
+<link rel="icon" href="pad.svg" type="image/svg+xml">
+<link rel="preload" href="cover.png" as="image" fetchpriority="high">
+<link rel="stylesheet" href="site.css">
+<script src="stories.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header id="header"><nav aria-label="主导航">
+<a class="brand" href="#home" aria-label="Rex Replay，返回封面"><img src="pad.svg" width="48" height="32" alt=""><span id="brandmark">REX REPLAY</span></a>
+<div class="navlinks"><a href="/posts/ai/ai_review_2026/">返回文章</a><a href="#map">成长地图</a><a href="#stats">数据回顾</a><a class="baglink" href="#pack"><span data-icon="bag"></span>提示词背包</a></div>
+<button id="hamburger" aria-label="打开导航" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+</nav><div id="drawer" hidden><a href="/posts/ai/ai_review_2026/">返回文章</a><a href="#map">成长地图</a><a href="#stats">数据回顾</a><a href="#pack">提示词背包</a><button class="source">统计说明</button></div></header>
+<main>
+<noscript><p>回放需要启用 JavaScript，也可以直接<a href="/posts/ai/ai_review_2026/">阅读博客正文</a>。</p></noscript>
+<section id="home" aria-labelledby="title">
+ <div class="vista"><img class="scene" src="cover.png" alt="戴橙色耳机的小恐龙和悬浮机器人在草地上一起用电脑" loading="eager" fetchpriority="high"></div>
+ <div class="heroCopy">
+  <div class="kicker"><div id="hearts" aria-hidden="true"></div><span>2026 年度报告</span></div>
+  <h1 id="title"><img src="title.svg" alt="我的 AI 进化史"></h1>
+  <p>翻了翻过去八个月的聊天记录，<br>我挑了六段，聊聊我是怎么用 AI 的。</p>
+  <a href="#map" class="btn yellow cta"><span data-icon="play"></span>开始回放</a>
+ </div>
+ <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+</section>
+<section id="map" aria-labelledby="mapTitle" class="paper">
+ <div class="wrap">
+  <div class="sectionHead"><h2 id="mapTitle"><span data-icon="flag"></span>成长地图</h2><span class="progress"><span id="progressCount">已回看 1 / 6</span><span id="ticks" aria-hidden="true"></span></span></div>
+  <div id="stops" role="tablist" aria-label="选择一段对话"></div>
+  <div id="stage" role="tabpanel" tabindex="0">
+   <div class="story"><div id="where"></div><h3 id="storyTitle"></h3><p id="storyText"></p><div id="discovery"></div>
+   <div class="actions"><button class="btn yellow" id="nextStory"></button><a href="#pack" id="jumpPrompt"><span data-icon="bag"></span>查看提示词</a></div></div>
+   <div class="log"><div class="loghead"><span data-icon="bubble"></span><span id="logTitle">对话摘录</span><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span></div><div id="exchange"></div></div>
+  </div>
+ </div>
+</section>
+<section id="stats" aria-labelledby="statsTitle" class="night">
+ <div class="wrap">
+  <div class="sectionHead"><h2 id="statsTitle"><span data-icon="star"></span>数据回顾</h2><button class="source">统计说明</button></div>
+  <div class="dataGrid">
+   <article class="dataPiece"><span class="meta">CODE CUBE　／　项目协作</span>
+    <h3><strong>29</strong> 段对话</h3><p>7 月有 22 段。7 月 28 日和 31 日，<br>我两次用同一句话，让 Codex 帮我做复盘。</p>
+    <div class="bars" aria-label="5 月 2 段，6 月 1 段，7 月 22 段，8 月 3 段，9 月 1 段" role="img"></div>
+   </article>
+   <article class="dataPiece"><span class="meta">RESEARCH-PAPERS　／　规则精简</span>
+    <h3><strong>−307</strong> 行</h3><p>论文阅读 Skill 的三个文件从 502 行精简到 195 行。<br>方法、实验设置和评价协议，我仍然要求完整翻译。</p>
+    <div class="compare">
+      <div><span>精简前</span><b>502 行</b></div><div class="barline"><i style="--span:100%"></i></div>
+      <div><span>调整后</span><b>195 行</b></div><div class="barline"><i style="--span:38.8446%"></i></div>
+    </div>
+   </article>
+   <article class="dataPiece weeks">
+   <div><span class="meta">CODEX　／　定时任务</span><h3><strong>13</strong> 期周报</h3><p>从 10 月 5 日到 12 月 28 日，每周都有记录。<br>点一下日期，看看那一周有哪些变化。</p></div>
+   <div class="calendar"><div id="dates" aria-label="周报日期"></div><div id="week" aria-live="polite"></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="pack" class="paper" aria-labelledby="packTitle">
+ <div class="wrap">
+  <div class="sectionHead"><h2 id="packTitle"><span data-icon="bag"></span>提示词背包</h2></div>
+  <p class="subtitle">我把这几次对话整理成了 6 条提示词。可以直接改，方括号里换成自己的内容就行。</p>
+  <div class="workbench">
+   <div id="inventory" role="tablist" aria-label="选择提示词模板" aria-orientation="vertical"></div>
+   <section class="editor" role="tabpanel" id="editor">
+    <div class="editHead"><h3 id="promptName"></h3><button id="reset">恢复原文</button></div>
+    <textarea id="prompt" spellcheck="false" aria-labelledby="promptName"></textarea>
+    <div class="editBottom"><span id="copyState" role="status">修改只在本页保留</span><button class="btn yellow" id="copy"><span data-icon="copy"></span>复制提示词</button></div>
+   </section>
+  </div>
+ </div>
+</section>
+<section class="ending" aria-labelledby="nextYear"><div class="wrap">
+ <div class="finalIcon" data-icon="bot"></div>
+ <div class="endText"><span>留给 2027 年的一道题</span><h2 id="nextYear">为什么要查询两次？</h2>
+ <p>7 月，Codex 在一段部署代码里查了两次同一个应用。<br class="hideSmall">当时我觉得，查一次应该也够了吧？</p>
+ <p>如果删掉第二次查询，怎样写一个测试，才能发现问题？</p></div>
+ <a class="btn white" href="/posts/ai/ai_review_2026/"><span data-icon="home"></span>返回文章</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>REX REPLAY　·　2026</span><button class="source">关于这份报告</button></div></footer>
+<dialog id="notes" aria-labelledby="sourceTitle">
+ <div class="noteTop"><h2 id="sourceTitle">关于这份报告</h2><button id="close" aria-label="关闭说明">×</button></div>
+ <div class="noteBody">
+ <p>我选了 2026 年 5 月到 12 月还保留着的六组 ChatGPT 和 Codex 对话，日期按北京时间记录。这几组数字只统计了对应的项目和任务。</p>
+ <h3>怎样读这些数字</h3>
+ <ul><li>29 段对话按 Codex 中 Code Cube 项目目录下的独立会话计数，按创建月归类。未统计其他窗口里提到项目的次数。</li>
+ <li>502 行和 195 行来自 8 月 11 日论文阅读 Skill 的修改回执，统计三个主要文件的总行数。没有据此推算 token 用量、费用或质量变化。</li>
+ <li>13 期来自同一项定时任务的执行记录，日期沿用实际执行日期。周报只摘取当周的变化，省略了具体的跟踪对象。</li></ul>
+ <h3>原话与整理</h3>
+ <p>对话摘录保留当时的措辞。定时任务部分显示的是周报摘要。可复制的提示词是我为这次回顾重新整理的，编辑内容只保留在当前页面。</p>
+ </div>
+</dialog>
+</body>
+</html>
